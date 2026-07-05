@@ -1,6 +1,3 @@
-Es crucial que esta sección basada en la auditoría técnica aparezca en la Wiki para guiar los pasos antes de lanzar el proyecto a producción.
-
-```markdown
 # Cumplimiento Legal y Privacidad (Auditoría de Cumplimiento)
 
 **Última revisión técnica:** 2026-07-05  
@@ -24,7 +21,7 @@ El análisis técnico del código detectó los siguientes puntos que requieren c
 
 ---
 
-## 🚗 Cumplimiento de Normativa de Aparcamientos
+## Cumplimiento de Normativa de Aparcamientos
 
 La aplicación **cumple de manera excelente** con las directrices de distribución de espacios (Real Decreto 505/2007, CTE DB-SUA y Ley 15/2022 de igualdad de trato):
 * Garantiza plazas reservadas para Personas con Movilidad Reducida (PMR) y vehículos eléctricos.
