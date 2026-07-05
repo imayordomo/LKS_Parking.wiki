@@ -25,7 +25,7 @@ Este espacio documenta los fundamentos de diseño del proyecto, divididos en dos
 
 ---
 
-## 💼 2. BDR: Decisiones de Negocio y Desarrollo
+## 2. BDR: Decisiones de Negocio y Desarrollo
 
 ### BDR-01: Validación de Unicidad de Matrículas
 * **Contexto:** Un vehículo en el mundo real posee una identificación única (matrícula). El sistema debe evitar que múltiples usuarios registren la misma matrícula, previniendo fraudes o duplicidad en las reservas.
