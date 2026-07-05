@@ -8,14 +8,13 @@
 
 Para facilitar la navegación, la documentación se ha dividido en las siguientes secciones:
 
-* **[Requisitos del Proyecto](Requisitos-del-Proyecto):** Requisitos mínimos solicitados y su estado de cumplimiento.
-* **[Arquitectura y Diseño](Arquitectura-y-Diseño):** Patrón MVVM, flujo de datos y el diagrama general del sistema.
-* **[Registro de Decisiones (ADR)](Registro-de-Decisiones):** Por qué se eligieron ciertas tecnologías y enfoques de diseño.
-* **[Guía de Instalación y Configuración](Guía-de-Instalación):** Cómo clonar, configurar Firebase y arrancar el proyecto localmente.
-* **[Base de Datos y Modelado](Base-de-Datos):** Estructura de colecciones de Firestore, modelos de datos y relaciones ER.
-* **[Manual de Pruebas y Calidad](Manual-de-Pruebas):** Stack de testing (MockK, Turbine), cobertura con JaCoCo y análisis con Detekt.
-* **[Integración Continua (CI/CD)](CI-CD):** Explicación del workflow automatizado en GitHub Actions.
-* **[Cumplimiento Legal y Privacidad](Cumplimiento-Legal):** Revisión de conformidad con el RGPD, LOPDGDD y normativas de distribución de aparcamientos en España.
+* **[Requisitos del Proyecto](Requisitos-del-Proyecto):** Requisitos mínimos exigidos por el aula de empresa y estado de cumplimiento.
+* **[Arquitectura y Diseño](Arquitectura-y-Diseño):** Patrón MVVM, flujo de datos unificado y diagramas de componentes del sistema.
+* **[Base de Datos y Modelado](Base-de-Datos):** Colecciones de Firestore, diagramas entidad-relación y gestión de persistencia.
+* **[Registro de Decisiones (ADR y BDR)](Registro-de-Decisiones):** Justificación técnica de las decisiones estratégicas de arquitectura.
+* **[Integración y Despliegue Continuo (CI-CD)](CI-CD):** Explicación del comportamiento de los pipelines automatizados y el control con SonarCloud.
+* **[Onboarding Técnico y Stack Tecnológico](Onboarding-Técnico):** Versiones de SDK, librerías del proyecto y mitigación de errores conocidos de compilación.
+* **[Cumplimiento Legal y Privacidad](Cumplimiento-Legal):** Auditoría técnica frente al RGPD, LOPDGDD y normativas de asignación de aparcamientos.
 
 ---
 
