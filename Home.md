@@ -10,11 +10,11 @@ Para facilitar la navegación, la documentación se ha dividido en las siguiente
 
 * **[Requisitos del Proyecto](Requisitos-del-Proyecto):** Requisitos mínimos exigidos por el aula de empresa y estado de cumplimiento.
 * **[Arquitectura y Diseño](Arquitectura-y-Diseño):** Patrón MVVM, flujo de datos unificado y diagramas de componentes del sistema.
-* **[Base de Datos y Modelado](Base-de-Datos):** Colecciones de Firestore, diagramas entidad-relación y gestión de persistencia.
+* **[Base de Datos y Modelado](Base-de-Datos-y-Modelado):** Colecciones de Firestore, diagramas entidad-relación y gestión de persistencia.
 * **[Registro de Decisiones (ADR y BDR)](Registro-de-Decisiones):** Justificación técnica de las decisiones estratégicas de arquitectura.
-* **[Integración y Despliegue Continuo (CI-CD)](CI-CD):** Explicación del comportamiento de los pipelines automatizados y el control con SonarCloud.
-* **[Onboarding Técnico y Stack Tecnológico](Onboarding-Técnico):** Versiones de SDK, librerías del proyecto y mitigación de errores conocidos de compilación.
-* **[Cumplimiento Legal y Privacidad](Cumplimiento-Legal):** Auditoría técnica frente al RGPD, LOPDGDD y normativas de asignación de aparcamientos.
+* **[Integración y Despliegue Continuo (CI-CD)](Integración-y-Despliegue-Continuo-(CI‐CD)):** Explicación del comportamiento de los pipelines automatizados y el control con SonarCloud.
+* **[Onboarding Técnico y Stack Tecnológico](Onboarding-Técnico-y-Stack-Tecnológico):** Versiones de SDK, librerías del proyecto y mitigación de errores conocidos de compilación.
+* **[Cumplimiento Legal y Privacidad](Cumplimiento-Legal-y-Privacidad):** Auditoría técnica frente al RGPD, LOPDGDD y normativas de asignación de aparcamientos.
 
 ---
 
