@@ -7,11 +7,11 @@
 
 ## Diagnóstico del RGPD / LOPDGDD
 
-### Aspectos Correctos (Buenas Prácticas)
+### Aspectos Correctos
 * **Minimización de Datos:** Solo se recopilan los datos estrictamente necesarios para la operativa (nombre, email corporativo, matrícula y tipo de vehículo).
 * **Seguridad en Tránsito:** Tráfico cifrado mediante HTTPS garantizado por la directiva `android:usesCleartextTraffic="false"`.
 * **Control de Accesos:** Consultas de Firestore acotadas estrictamente por el identificador del usuario (`userId`).
-* **Derecho al Olvido (Eliminación de Cuenta):** Actualmente el botón `logout()` solo borra el estado local. Se debe programar una función que elimine de Firestore los datos del usuario si este solicita la baja (Art. 17 RGPD).
+* **Derecho al Olvido (Eliminación de Cuenta):** Mediante el botón de "eliminar cuenta" se asegura de que se eliminen de Firestore los datos del usuario (Art. 17 RGPD).
 
 ### Brechas Críticas a Resolver
 El análisis técnico del código detectó los siguientes puntos que requieren corrección legal inmediata:
